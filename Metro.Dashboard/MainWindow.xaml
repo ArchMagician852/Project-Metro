@@ -14,14 +14,14 @@
  <Grid>
    <TextBlock Text="Project Metro | Development build 0.0.1"
               HorizontalAlignment="Center" VerticalAlignment="Center" />
-    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,60,0,0">
-      <TextBlock Text="home" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroForegroundBrush}"/>
-      <TextBlock Text="social" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
-      <TextBlock Text="games" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
-      <TextBlock Text="tv &amp; movies" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
-      <TextBlock Text="music" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
-      <TextBlock Text="apps" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
-      <TextBlock Text="settings" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
+    <StackPanel x:Name="NavigationPanel" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,60,0,0">
+      <TextBlock x:Name="HomeTab" Text="home" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroForegroundBrush}"/>
+      <TextBlock x:Name="SocialTab" Text="social" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
+      <TextBlock x:Name="GamesTab" Text="games" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
+      <TextBlock x:Name="MoviesTab" Text="tv &amp; movies" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
+      <TextBlock x:Name="MusicTab" Text="music" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
+      <TextBlock x:Name="AppsTab" Text="apps" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
+      <TextBlock x:Name="SettingsTab" Text="settings" Margin="15,0,15,0" FontSize="28" Foreground="{StaticResource MetroSecondaryBrush}"/>
     </StackPanel>
  </Grid>
  </Window>
