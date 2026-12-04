@@ -7,11 +7,12 @@
  WindowStyle="None"
  WindowState="Maximized"
  ResizeMode="NoResize"
- Background="#171717"
+ Background="{StaticResource MetroBackgroundBrush}"
  FontFamily="Segoe UI"
- Foreground="White">
+ Foreground="{StaticResource MetroForegroundBrush}">
+
  <Grid>
    <TextBlock Text="Project Metro | Development build 0.0.1"
               HorizontalAlignment="Center" VerticalAlignment="Center" />
  </Grid>
-</Window>
+ </Window>
