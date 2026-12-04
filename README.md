@@ -11,10 +11,13 @@ Project Metro aims to faithfully recreate the Xbox 360 Metro dashboard while int
 
 ## Dashboard Inspiration
 
-![Metro Dashboard]
-<img width="359" height="203" alt="image" src="https://github.com/user-attachments/assets/5cfb620f-6d82-48f3-adc8-3c8c6a468f79" />
+<p align="center">
+  <img width="600" alt="Xbox 360 Metro Dashboard" src="https://github.com/user-attachments/assets/5cfb620f-6d82-48f3-adc8-3c8c6a468f79" />
+</p>
 
-![Metro Dashboard Home]<img width="359" height="203" alt="image" src="https://github.com/user-attachments/assets/8ba545f8-5def-4190-92d5-563447dc47b5" />
+<p align="center">
+  <img width="600" alt="Xbox 360 Metro Dashboard Home" src="https://github.com/user-attachments/assets/8ba545f8-5def-4190-92d5-563447dc47b5" />
+</p>
 
 ## Planned Features
 
